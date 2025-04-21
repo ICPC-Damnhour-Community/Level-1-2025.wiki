@@ -55,8 +55,8 @@ Welcome to Week 1! 🎉 In this week, we’ll explore fundamental problem-solvin
 
 | 🔍 Problem | 🎥 Video Tutorial | 🔗 Code Solution |
 |-----------|------------------|------------------|
-| **A - Contest Problem A** | [Watch Solution] | [Code](https://github.com/example) |
-| **B - Contest Problem B** | [Watch Solution] | [Code](https://github.com/example) |
+| **A - Contest Problem A** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **B - Contest Problem B** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
 | **C - Contest Problem C** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
 | **D - Contest Problem D** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
 
