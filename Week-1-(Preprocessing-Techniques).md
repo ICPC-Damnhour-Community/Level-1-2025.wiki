@@ -40,11 +40,11 @@ Welcome to Week 1! 🎉 In this week, we’ll explore fundamental problem-solvin
 
 | 🔍 **Problem Name** | 🎥 **Video Solution** | 💻 **Code Solution** |
 |----------------------|----------------------|----------------------|
-| **A - ** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **B - **    | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **C - **  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **D - **  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **E - **   | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **A -** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **B -**    | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **C -**  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **D -**  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **E -**   | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
 
 ---
 
