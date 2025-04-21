@@ -28,13 +28,14 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 | Week | Topic                                                                                         | 
 |------|-----------------------------------------------------------------------------------------------|
 | [**Week 1**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-1-(Preprocessing-Techniques)) | *Prefix Sums, Partial Sum, and Frequency Arrays.* |
-| [**Week 2**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-02-(Two-Pointers-Binary-Search)) | *Sliding Window, Two-Pointer Techniques and Binary Search.* |
-| [**Week 3**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-03-(Greedy)) | *Greedy Algorithms and Techniques.* |
-| [**Week 4**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-04-(Complete-Search)) | *Brute-force and Backtracking.* |
-| [**Week 5**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-05-(Number-Theory)) | *Divisibility, GCD, LCM, Primes, Sieve.* |
-| [**Week 6**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-06-(Counting-Techniques)) | *Mathematical and Combinatorial Counting.* |
-| [**Week 7**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-07-(Bitmasking)) | *Bitwise Operations and Bitmasking Problems.* |
-| [**Week 8**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-08-(Graph-Introduction)) | *Graph Basics, Representation, and Traversal (DFS, BFS).* |
+| [**Week 2**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-02-(Binary-Search)) | *Standard Binary Search, and Binary Search on Answer.* |
+| [**Week 3**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-03-(Two-Pointers)) | *Sliding Window and Two-Pointer Techniques.* |
+| [**Week 4**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-04-(Greedy)) | *Greedy Algorithms and Techniques.* |
+| [**Week 5**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-05-(Complete-Search)) | *Brute-force and Backtracking.* |
+| [**Week 6**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-06-(Number-Theory)) | *Divisibility, GCD, LCM, Primes, Sieve.* |
+| [**Week 7**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-07-(Counting-Techniques)) | *Mathematical and Combinatorial Counting.* |
+| [**Week 8**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-08-(Bitmasking)) | *Bitwise Operations and Bitmasking Problems.* |
+| [**Week 9**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-09-(Graph-Introduction)) | *Graph Basics, Representation, and Traversal.* |
 
 ---
 
