@@ -27,7 +27,7 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 
 | Week | Topic                                                                                         | 
 |------|-----------------------------------------------------------------------------------------------|
-| [**Week 1**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-01-(Static-Range-Queries)) | *Prefix Sums, Partial Sum, and Frequency Arrays.* |
+| [**Week 1**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-1-(Preprocessing-Techniques)) | *Prefix Sums, Partial Sum, and Frequency Arrays.* |
 | [**Week 2**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-02-(Two-Pointers-Binary-Search)) | *Sliding Window, Two-Pointer Techniques and Binary Search.* |
 | [**Week 3**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-03-(Greedy)) | *Greedy Algorithms and Techniques.* |
 | [**Week 4**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-04-(Complete-Search)) | *Brute-force and Backtracking.* |
