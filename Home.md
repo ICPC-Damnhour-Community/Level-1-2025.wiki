@@ -28,8 +28,8 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 | Week | Topic                                                                                         | 
 |------|-----------------------------------------------------------------------------------------------|
 | [**Week 1**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-1-(Preprocessing-Techniques)) | *Prefix Sums, Partial Sum, and Frequency Arrays.* |
-| [**Week 2**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-02-(Binary-Search)) | *Standard Binary Search, and Binary Search on Answer.* |
-| [**Week 3**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-03-(Two-Pointers)) | *Sliding Window and Two-Pointer Techniques.* |
+| [**Week 2**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-2-(Two-Pointers-&-Sliding-Window)) | *Sliding Window and Two-Pointer Techniques.* |
+| [**Week 3**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-03-(Binary-Search)) | *Standard Binary Search, and Binary Search on Answer.*   |
 | [**Week 4**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-04-(Greedy)) | *Greedy Algorithms and Techniques.* |
 | [**Week 5**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-05-(Complete-Search)) | *Brute-force and Backtracking.* |
 | [**Week 6**](https://github.com/ICPC-Damnhour-Community/Level-1-2025/wiki/Week-06-(Number-Theory)) | *Divisibility, GCD, LCM, Primes, Sieve.* |
