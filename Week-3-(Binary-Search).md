@@ -13,7 +13,8 @@ Welcome to Week 3! This week, we’ll explore **Binary Search** and its powerful
 | **Binary Search (USACO Guide)**                  | 📄 Article   | [Explore Here](https://usaco.guide/silver/binary-search?lang=cpp)         |
 | **Interactive Problems (CF Blog)**               | 📄 Article   | [Read Here](https://codeforces.com/blog/entry/45307)                       |
 | **Interactive Problems (CS Academy)**            | 📄 Article   | [Read Here](https://csacademy.com/blog/introducing-interactive-problems/) |
-
+| **Binary Search (2024 Session - Part 1)** | 🎬 Video | [▶ Watch Here](https://youtu.be/b7LHIiDvqZQ) |
+| **Ternary Search & Interactive Problems (Part 2)** | 🎬 Video | [▶ Watch Here](https://youtu.be/bUm-_CYA_gI) |
 ---
 
 ## 🎥 Lecture Session
