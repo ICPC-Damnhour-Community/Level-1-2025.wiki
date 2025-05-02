@@ -1,6 +1,6 @@
 # Binary Search
 
-Welcome to Week 3! 📦 This week, we’ll explore **Binary Search** and its powerful variations. Binary search is more than just searching in a sorted array — it’s a versatile technique used for **optimization problems**, **floating-point answers**, and even **interactive problems**. We'll also learn about built-in utilities like `lower_bound()` and `upper_bound()` to boost your coding efficiency. Mastering this will supercharge your ability to solve a wide array of algorithmic problems! 🚀
+Welcome to Week 3! This week, we’ll explore **Binary Search** and its powerful variations. Binary search is more than just searching in a sorted array — it’s a versatile technique used for **optimization problems**, **floating-point answers**, and even **interactive problems**. We'll also learn about built-in utilities like `lower_bound()` and `upper_bound()` to boost your coding efficiency. Mastering this will supercharge your ability to solve a wide array of algorithmic problems!
 
 ---
 
