@@ -9,7 +9,7 @@ Welcome to Week 3! This week, we’ll explore **Binary Search** and its powerful
 | 📝 **Topic**                                     | **Type**    | 🔗 **Link**                                                                 |
 |--------------------------------------------------|-------------|------------------------------------------------------------------------------|
 | **Binary Search (Dr. Mostafa Saad)**             | 🎬 Video     | [▶ Watch Here](https://www.youtube.com/watch?v=2G7RzlxTNPo)                |
-| **Binary Search for Optimization (Eng. Afifi)**  | 🎬 Video     | [▶ Watch Here](https://www.youtube.com/watch?v=MTF8a-NYA4I)                |
+| **Binary Search for Optimization (Eng. Muhammed Afifi)**  | 🎬 Video     | [▶ Watch Here](https://www.youtube.com/watch?v=MTF8a-NYA4I)                |
 | **Binary Search (USACO Guide)**                  | 📄 Article   | [Explore Here](https://usaco.guide/silver/binary-search?lang=cpp)         |
 | **Interactive Problems (CF Blog)**               | 📄 Article   | [Read Here](https://codeforces.com/blog/entry/45307)                       |
 | **Interactive Problems (CS Academy)**            | 📄 Article   | [Read Here](https://csacademy.com/blog/introducing-interactive-problems/) |
