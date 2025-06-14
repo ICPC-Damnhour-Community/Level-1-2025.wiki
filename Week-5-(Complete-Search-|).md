@@ -11,7 +11,7 @@ Welcome to Week 5! This week, we explore **Complete Search with Recursion**, com
 | **2023 Session (Eng. Amr Hossam)**                  | 🎬 Video     | [▶ Watch Here](https://www.youtube.com/watch?v=gNV4-MG4QH8)                 |
 | **Complete Search (Dr. Mostafa Saad)**              | 🎬 Video     | [▶ Watch Here](https://www.youtube.com/watch?v=hLXVhRzqq18)                 |
 | **Basic Complete Search (USACO Guide)**             | 📄 Article   | [Explore Here](https://usaco.guide/bronze/intro-complete?lang=cpp)          |
-| **Complete Search with Recursion (USACO Guide)**    | 📄 Article   | [Explore Here](https://usaco.guide/bronze/complete-rec?lang=cpp)            |
+| **Complete Search with Recursion (USACO Guide)**    | 📄 Article   | [Explore Here](https://usaco.guide/bronze/complete-rec?lang=cpp#backtracking)            |
 | **Reading: USACO CP Handbook (PDF)**                | 📄 PDF       | [Page 55](https://usaco.guide/CP2.pdf#page=55)                              |
 | **Reading: Competitive Programmer’s Handbook**      | 📄 PDF       | [Page 60](https://usaco.guide/CPH.pdf#page=60)                              |
 
