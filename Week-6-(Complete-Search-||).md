@@ -15,8 +15,10 @@ Welcome to **Week 6**! This week, we dive deeper into **Complete Search**, this 
 | **popcount & bitsets (Video)**                      | 🎬 Video     | [▶ Watch](https://www.youtube.com/watch?v=jqJ5s077OKo&list=PLl0KD3g-oDOHpWRyyGBUJ9jmul0lUOD80) |
 | **Bits in Arabic (Dr. Mostafa Saad)**               | 🎬 Video     | [▶ Watch](https://www.youtube.com/watch?v=ldwGf-iVsdU)                      |
 | **Bitmasks for Beginners**                          | 📄 Blog      | [Read Here](https://codeforces.com/blog/entry/18169)                        |
+| **Submask Enumeration (CP-Algorithms)**             | 📄 Article   | [Read Here](https://cp-algorithms.com/algebra/all-submasks.html)           |
 | **USACO Guide: Intro to Bitwise Operators**         | 📄 Guide     | [Explore Here](https://usaco.guide/silver/intro-bitwise?lang=cpp)          |
 | **USACO Guide: Complete Search Using Bitmask**      | 📄 Guide     | [Explore Here](https://usaco.guide/bronze/complete-rec?lang=cpp)           |
+
 
 ---
 
