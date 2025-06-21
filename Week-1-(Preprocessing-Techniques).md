@@ -40,11 +40,16 @@ Welcome to Week 1! 🎉 In this week, we’ll explore fundamental problem-solvin
 
 | 🔍 **Problem Name** | 🎥 **Video Solution** | 💻 **Code Solution** |
 |----------------------|----------------------|----------------------|
-| **A -** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **B -**    | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **C -**  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **D -**  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **E -**   | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **A -** Books | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **B -** Maximum Sum of Products  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **C -** AquaMoon and Stolen String | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **D -** Social Distance | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **E -** Illy and Queries  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **F -** Karen and Coffee | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **G -** Guess the Permutation  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **H -** Kuriyama Mirai's Stones| [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **I -** Fence | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **J -** Greg and Array  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
 
 ---
 
