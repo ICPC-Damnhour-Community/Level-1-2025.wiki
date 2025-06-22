@@ -41,11 +41,11 @@ Welcome to Week 3! This week, we’ll explore **Binary Search** and its powerful
 | **C -** Points on Line | [Watch Solution](https://www.youtube.com/watch?v=tg0Rl7r2uy0&t=2388s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/C.cpp) |
 | **D -** Worms | [Watch Solution](https://www.youtube.com/watch?v=tg0Rl7r2uy0&t=3554s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/D.cpp) |
 | **E -** Glider | [Watch Solution](https://www.youtube.com/watch?v=tg0Rl7r2uy0&t=4221s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/E.cpp) |
-| **F -** Reorder the Array | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/F.cpp) |
-| **G -** Born this Way | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/G.cpp) |
-| **H -** Meme Problem | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/H.cpp) |
-| **I -** String Game | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/I.cpp) |
-| **J -** Letters | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/J.cpp) |
+| **F -** Reorder the Array | [Watch Solution](https://www.youtube.com/watch?v=vYA6Unet6RU&t=15s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/F.cpp) |
+| **G -** Born this Way | [Watch Solution](https://www.youtube.com/watch?v=vYA6Unet6RU&t=734s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/G.cpp) |
+| **H -** Meme Problem | [Watch Solution](https://www.youtube.com/watch?v=vYA6Unet6RU&t=1860s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/H.cpp) |
+| **I -** String Game | [Watch Solution](https://www.youtube.com/watch?v=vYA6Unet6RU&t=2840s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/I.cpp) |
+| **J -** Letters | [Watch Solution](https://www.youtube.com/watch?v=vYA6Unet6RU&t=3736s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/J.cpp) |
 | **K -** Ruler (Easy Version) | [Watch Solution](https://youtu.be/8EOZnFBX6Q8?si=mc3CGz13bEHK9fkM) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/K.cpp) |
 | **L -** Signature Nightmare | [Watch Solution](https://youtu.be/PpuAHaghejA?si=K3yhb45wpy-yem8t) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/L.cpp) |
 | **M -** Maximum Median | [Watch Solution](https://youtu.be/EYgrqSO4HIo?si=HLe1GiwFOero3Jp6) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/M.cpp) |
