@@ -36,16 +36,16 @@ Welcome to Week 5! This week, we explore **Complete Search with Recursion**, com
 
 | 🔍 **Problem Name** | 🎥 **Video Solution** | 💻 **Code Solution** |
 |---------------------|-----------------------|----------------------|
-| **A -** The maximum path-sum | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **B -** Game 23 | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **C -** Knapsack | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **D -** Sum it up | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **E -** The number of paths in grid | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **F -** Thanos Sort | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **G -** Easy Longest Common Subsequence | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **H -** Divisibility by Eight | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **I -** Dreamoon and WiFi | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **J -** Back to the 8-Queens | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **A -** The maximum path-sum | [Watch Solution](https://www.youtube.com/watch?v=nowF6hfeSZA&t=373s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-5/Upsolving/A.cpp) |
+| **B -** Game 23 | [Watch Solution](https://www.youtube.com/watch?v=nowF6hfeSZA&t=1389s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-5/Upsolving/B.cpp) |
+| **C -** Knapsack | [Watch Solution](https://www.youtube.com/watch?v=nowF6hfeSZA&t=2720s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-5/Upsolving/C.cpp) |
+| **D -** Sum it up | [Watch Solution](https://www.youtube.com/watch?v=nowF6hfeSZA&t=3715s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-5/Upsolving/D.cpp) |
+| **E -** The number of paths in grid | [Watch Solution](https://www.youtube.com/watch?v=PrIC4rcct6I&t=0s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-5/Upsolving/E.cpp) |
+| **F -** Thanos Sort | [Watch Solution](https://www.youtube.com/watch?v=PrIC4rcct6I&t=1220s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-5/Upsolving/F.cpp) |
+| **G -** Easy Longest Common Subsequence | [Watch Solution](https://www.youtube.com/watch?v=PrIC4rcct6I&t=1970s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-5/Upsolving/G.cpp) |
+| **H -** Divisibility by Eight | [Watch Solution](https://youtu.be/nO6nCyNW9RM?si=6hQTQ4r30_zKHv58) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-5/Upsolving/H.cpp) |
+| **I -** Dreamoon and WiFi | [Watch Solution](https://youtu.be/LOtRxZxw0oc?si=ygEqxFh_4SLfCOKq) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-5/Upsolving/I.cpp) |
+| **J -** Back to the 8-Queens | [Watch Solution](https://youtu.be/atbGnasgIrw?si=S_sLAxa2QZRkAwgR) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-5/Upsolving/J.cpp) |
 
 ---
 
