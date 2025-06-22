@@ -29,17 +29,28 @@ Welcome to Week 2! 🎉 This week, we’ll dive deep into two fundamental techni
 
 ## 📄 Practice Sheet
 
-- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/711217)
+- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/712717)
 
 ### **Problems**
 
 | 🔍 **Problem Name** | 🎥 **Video Solution** | 💻 **Code Solution** |
 |---------------------|-----------------------|----------------------|
-| **A -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **B -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **C -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **D -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **E -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **A -** Favorite Sequence | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/A.cpp) |
+| **B -** Sereja and Dima | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/B.cpp) |
+| **C -** Lecture Sleep | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/C.cpp) |
+| **D -** The Monkey and the Oiled Bamboo | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/D.cpp) |
+| **E -** Maximum Sum of Products | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/E.cpp) |
+| **F -** Kuriyama Mirai's Stones | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/F.cpp) |
+| **G -** Books | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/G.cpp) |
+| **H -** Also Try Minecraft | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/H.cpp) |
+| **I -** Fence | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/I.cpp) |
+| **J -** Ily and Queries | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/J.cpp) |
+| **K -** Greg and Array  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/K.cpp) |
+| **L -** Guess the Permutation | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/L.cpp) |
+| **M -** Lineland Mail | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/M.cpp) |
+| **N -** Sum of Three Values | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/N.cpp) |
+| **O -** Maximum K Sums | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/O.cpp) |
+| **P -** Number of Palindromes | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/P.cpp) |
 
 ---
 
