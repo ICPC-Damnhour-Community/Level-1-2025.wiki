@@ -35,14 +35,14 @@ Welcome to Week 2! 🎉 This week, we’ll dive deep into two fundamental techni
 
 | 🔍 **Problem Name** | 🎥 **Video Solution** | 💻 **Code Solution** |
 |---------------------|-----------------------|----------------------|
-| **A -** Favorite Sequence | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/A.cpp) |
-| **B -** Sereja and Dima | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/B.cpp) |
-| **C -** Lecture Sleep | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/C.cpp) |
-| **D -** The Monkey and the Oiled Bamboo | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/D.cpp) |
-| **E -** Maximum Sum of Products | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/E.cpp) |
-| **F -** Kuriyama Mirai's Stones | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/F.cpp) |
-| **G -** Books | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/G.cpp) |
-| **H -** Also Try Minecraft | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/H.cpp) |
+| **A -** Favorite Sequence | [Watch Solution](https://www.youtube.com/watch?v=nKQpPCHScmI&t=111s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/A.cpp) |
+| **B -** Sereja and Dima | [Watch Solution](https://www.youtube.com/watch?v=nKQpPCHScmI&t=941s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/B.cpp) |
+| **C -** Lecture Sleep | [Watch Solution](https://www.youtube.com/watch?v=nKQpPCHScmI&t=1803s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/C.cpp) |
+| **D -** The Monkey and the Oiled Bamboo | [Watch Solution](https://www.youtube.com/watch?v=nKQpPCHScmI&t=3097s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/D.cpp) |
+| **E -** Maximum Sum of Products | [Watch Solution](https://www.youtube.com/watch?v=nKQpPCHScmI&t=4679s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/E.cpp) |
+| **F -** Kuriyama Mirai's Stones | [Watch Solution](https://www.youtube.com/watch?v=nKQpPCHScmI&t=5666s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/F.cpp) |
+| **G -** Books | [Watch Solution](https://www.youtube.com/watch?v=nKQpPCHScmI&t=6251s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/G.cpp) |
+| **H -** Also Try Minecraft | [Watch Solution](https://www.youtube.com/watch?v=nKQpPCHScmI&t=6933s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/H.cpp) |
 | **I -** Fence | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/I.cpp) |
 | **J -** Ily and Queries | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/J.cpp) |
 | **K -** Greg and Array  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/K.cpp) |
