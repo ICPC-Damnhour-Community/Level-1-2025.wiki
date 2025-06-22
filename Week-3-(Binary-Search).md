@@ -36,11 +36,11 @@ Welcome to Week 3! This week, we’ll explore **Binary Search** and its powerful
 
 | 🔍 **Problem Name** | 🎥 **Video Solution** | 💻 **Code Solution** |
 |---------------------|-----------------------|----------------------|
-| **A -** Binary Search | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/A.cpp) |
-| **B -** Sagheer and Nubian Market | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/B.cpp) |
-| **C -** Points on Line | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/C.cpp) |
-| **D -** Worms | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/D.cpp) |
-| **E -** Glider | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/E.cpp) |
+| **A -** Binary Search | [Watch Solution](https://www.youtube.com/watch?v=tg0Rl7r2uy0&t=67s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/A.cpp) |
+| **B -** Sagheer and Nubian Market | [Watch Solution](https://www.youtube.com/watch?v=tg0Rl7r2uy0&t=976s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/B.cpp) |
+| **C -** Points on Line | [Watch Solution](https://www.youtube.com/watch?v=tg0Rl7r2uy0&t=2388s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/C.cpp) |
+| **D -** Worms | [Watch Solution](https://www.youtube.com/watch?v=tg0Rl7r2uy0&t=3554s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/D.cpp) |
+| **E -** Glider | [Watch Solution](https://www.youtube.com/watch?v=tg0Rl7r2uy0&t=4221s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/E.cpp) |
 | **F -** Reorder the Array | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/F.cpp) |
 | **G -** Born this Way | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/G.cpp) |
 | **H -** Meme Problem | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/H.cpp) |
