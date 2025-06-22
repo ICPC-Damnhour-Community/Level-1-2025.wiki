@@ -43,14 +43,14 @@ Welcome to Week 2! 🎉 This week, we’ll dive deep into two fundamental techni
 | **F -** Kuriyama Mirai's Stones | [Watch Solution](https://www.youtube.com/watch?v=nKQpPCHScmI&t=5666s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/F.cpp) |
 | **G -** Books | [Watch Solution](https://www.youtube.com/watch?v=nKQpPCHScmI&t=6251s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/G.cpp) |
 | **H -** Also Try Minecraft | [Watch Solution](https://www.youtube.com/watch?v=nKQpPCHScmI&t=6933s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/H.cpp) |
-| **I -** Fence | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/I.cpp) |
-| **J -** Ily and Queries | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/J.cpp) |
-| **K -** Greg and Array  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/K.cpp) |
-| **L -** Guess the Permutation | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/L.cpp) |
-| **M -** Lineland Mail | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/M.cpp) |
-| **N -** Sum of Three Values | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/N.cpp) |
-| **O -** Maximum K Sums | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/O.cpp) |
-| **P -** Number of Palindromes | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/P.cpp) |
+| **I -** Fence | [Watch Solution](https://www.youtube.com/watch?v=_NCLUhTMcdA&t=0s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/I.cpp) |
+| **J -** Ily and Queries | [Watch Solution](https://www.youtube.com/watch?v=_NCLUhTMcdA&t=355s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/J.cpp) |
+| **K -** Greg and Array  | [Watch Solution](https://www.youtube.com/watch?v=_NCLUhTMcdA&t=752s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/K.cpp) |
+| **L -** Guess the Permutation | [Watch Solution](https://www.youtube.com/watch?v=_NCLUhTMcdA&t=1525s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/L.cpp) |
+| **M -** Lineland Mail | [Watch Solution](https://www.youtube.com/watch?v=_NCLUhTMcdA&t=1732s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/M.cpp) |
+| **N -** Sum of Three Values | [Watch Solution](https://www.youtube.com/watch?v=_NCLUhTMcdA&t=2044s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/N.cpp) |
+| **O -** Maximum K Sums | [Watch Solution](https://www.youtube.com/watch?v=R-7pnDdzj18) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/O.cpp) |
+| **P -** Number of Palindromes | [Watch Solution](https://www.youtube.com/watch?v=_NCLUhTMcdA&t=2657s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-2/Upsolving/P.cpp) |
 
 ---
 
