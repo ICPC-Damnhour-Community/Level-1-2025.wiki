@@ -30,17 +30,30 @@ Welcome to Week 3! This week, we’ll explore **Binary Search** and its powerful
 
 ## 📄 Practice Sheet
 
-- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/711218)
+- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/714843)
 
 ### **Problems**
 
 | 🔍 **Problem Name** | 🎥 **Video Solution** | 💻 **Code Solution** |
 |---------------------|-----------------------|----------------------|
-| **A -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **B -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **C -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **D -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **E -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **A -** Binary Search | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/A.cpp) |
+| **B -** Sagheer and Nubian Market | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/B.cpp) |
+| **C -** Points on Line | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/C.cpp) |
+| **D -** Worms | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/D.cpp) |
+| **E -** Glider | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/E.cpp) |
+| **F -** Reorder the Array | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/F.cpp) |
+| **G -** Born this Way | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/G.cpp) |
+| **H -** Meme Problem | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/H.cpp) |
+| **I -** String Game | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/I.cpp) |
+| **J -** Letters | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/J.cpp) |
+| **K -** Ruler (Easy Version) | [Watch Solution](https://youtu.be/8EOZnFBX6Q8?si=mc3CGz13bEHK9fkM) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/K.cpp) |
+| **L -** Signature Nightmare | [Watch Solution](https://youtu.be/PpuAHaghejA?si=K3yhb45wpy-yem8t) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/L.cpp) |
+| **M -** Maximum Median | [Watch Solution](https://youtu.be/EYgrqSO4HIo?si=HLe1GiwFOero3Jp6) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/M.cpp) |
+| **N -** Energy exchange | [Watch Solution](https://youtu.be/-30AlE-2I8g?si=04i7n6Y2GKZ9lEiu) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/N.cpp) |
+| **O -** Interesting drink | [Watch Solution](https://youtu.be/SOX3peFKdfg?si=h8L6OEDotXgbRzYP) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/O.cpp) |
+| **P -**  Skibidus and Fanum Tax (hard version) | [Watch Solution](https://youtu.be/ucJ92_-YJZU?si=8lZCNRhPfX_BCBfT) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/P.cpp) |
+| **Q -** Array Division | [Watch Solution](https://youtu.be/JdQN96TmEto?si=IWqGSA8IUykkGH7O) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-3/Upsolving/Q.cpp) |
+
 
 ---
 
