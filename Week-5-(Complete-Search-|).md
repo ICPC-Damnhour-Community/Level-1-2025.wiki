@@ -30,17 +30,22 @@ Welcome to Week 5! This week, we explore **Complete Search with Recursion**, com
 
 ## 📄 Practice Sheet
 
-- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/711220)
+- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/722863)
 
 ### **Problems**
 
 | 🔍 **Problem Name** | 🎥 **Video Solution** | 💻 **Code Solution** |
 |---------------------|-----------------------|----------------------|
-| **A -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **B -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **C -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **D -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **E -**             | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **A -** The maximum path-sum | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **B -** Game 23 | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **C -** Knapsack | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **D -** Sum it up | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **E -** The number of paths in grid | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **F -** Thanos Sort | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **G -** Easy Longest Common Subsequence | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **H -** Divisibility by Eight | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **I -** Dreamoon and WiFi | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **J -** Back to the 8-Queens | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
 
 ---
 
