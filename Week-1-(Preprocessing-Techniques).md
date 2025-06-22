@@ -40,16 +40,16 @@ Welcome to Week 1! 🎉 In this week, we’ll explore fundamental problem-solvin
 
 | 🔍 **Problem Name** | 🎥 **Video Solution** | 💻 **Code Solution** |
 |----------------------|----------------------|----------------------|
-| **A -** Books | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **B -** Maximum Sum of Products  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **C -** AquaMoon and Stolen String | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **D -** Social Distance | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **E -** Illy and Queries  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **F -** Karen and Coffee | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **G -** Guess the Permutation  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **H -** Kuriyama Mirai's Stones| [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **I -** Fence | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **J -** Greg and Array  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **A -** Books | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-1/Upsolving/A.cpp) |
+| **B -** Maximum Sum of Products  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-1/Upsolving/B.cpp) |
+| **C -** AquaMoon and Stolen String | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-1/Upsolving/C.cpp) |
+| **D -** Social Distance | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-1/Upsolving/D.cpp) |
+| **E -** Illy and Queries  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-1/Upsolving/E.cpp) |
+| **F -** Karen and Coffee | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-1/Upsolving/F.cpp) |
+| **G -** Guess the Permutation  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-1/Upsolving/G.cpp) |
+| **H -** Kuriyama Mirai's Stones| [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-1/Upsolving/H.cpp) |
+| **I -** Fence | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-1/Upsolving/I.cpp) |
+| **J -** Greg and Array  | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-1/Upsolving/J.cpp) |
 
 ---
 
