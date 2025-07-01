@@ -41,20 +41,20 @@ Welcome to **Week 6**! This week, we dive deeper into **Complete Search**, this 
 
 | 🔍 **Problem Name** | 🎥 **Video Solution** | 💻 **Code Solution** |
 |---------------------|-----------------------|----------------------|
-| **A -**  Don't leave me | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/A.cpp) |
-| **B -**  The last order | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/B.cpp) |
-| **C -**  Raising Bacteria | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/C.cpp) |
-| **D -**  SUMdamental Decomposition | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/D.cpp) |
-| **E -**  And It's Non-Zero | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/E.cpp) |
-| **F -**  Bits | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/F.cpp) |
-| **G -**  Maximizing XOR | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/G.cpp) |
-| **H -**  Maximal AND | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/H.cpp) |
-| **I -**  AND, OR and square sum | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/I.cpp) |
-| **J -**  Range Xor Queries | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/J.cpp) |
-| **K -**  Bars | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/K.cpp) |
-| **L -**  Lucky Sum | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/L.cpp) |
-| **M -**  Penalty | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/M.cpp) |
-| **N -**  Maximum Subsequence | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/N.cpp) |
+| **A -**  Don't leave me | [Watch Solution](https://www.youtube.com/watch?v=MXoucaGMFBc&t=403s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/A.cpp) |
+| **B -**  The last order | [Watch Solution](https://www.youtube.com/watch?v=MXoucaGMFBc&t=1795s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/B.cpp) |
+| **C -**  Raising Bacteria | [Watch Solution](https://www.youtube.com/watch?v=MXoucaGMFBc&t=2871s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/C.cpp) |
+| **D -**  SUMdamental Decomposition | [Watch Solution](https://www.youtube.com/watch?v=MXoucaGMFBc&t=3156s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/D.cpp) |
+| **E -**  And It's Non-Zero | [Watch Solution](https://www.youtube.com/watch?v=MXoucaGMFBc&t=3871s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/E.cpp) |
+| **F -**  Bits | [Watch Solution](https://www.youtube.com/watch?v=HGzjFF_uY8w&t=0s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/F.cpp) |
+| **G -**  Maximizing XOR | [Watch Solution](https://www.youtube.com/watch?v=HGzjFF_uY8w&t=640s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/G.cpp) |
+| **H -**  Maximal AND | [Watch Solution](https://www.youtube.com/watch?v=HGzjFF_uY8w&t=1310s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/H.cpp) |
+| **I -**  AND, OR and square sum | [Watch Solution](https://www.youtube.com/watch?v=HGzjFF_uY8w&t=2340s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/I.cpp) |
+| **J -**  Range Xor Queries | [Watch Solution](https://www.youtube.com/watch?v=HGzjFF_uY8w&t=3485s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/J.cpp) |
+| **K -**  Bars | [Watch Solution](https://www.youtube.com/watch?v=u3nbXFE3p8A&t=0s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/K.cpp) |
+| **L -**  Lucky Sum | [Watch Solution](https://www.youtube.com/watch?v=u3nbXFE3p8A&t=585s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/L.cpp) |
+| **M -**  Penalty | [Watch Solution](https://youtu.be/M0MG7yqnXW8?si=hsbMiJQmfIkLM5qP&t=0s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/M.cpp) |
+| **N -**  Maximum Subsequence | [Watch Solution](https://youtu.be/M0MG7yqnXW8?si=hsbMiJQmfIkLM5qP&t=1062s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2025/blob/main/Week-6/Upsolving/N.cpp) |
 
 
 ---
